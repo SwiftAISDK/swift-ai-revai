@@ -1,44 +1,44 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-revai",
-  "version": "1.2.2",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.3.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.2.0"
+      "from": "1.9.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/revai 3.0.83 to 3.0.85. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request identity refresh."
+      "id": "weekly-upstream-20261206",
+      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/revai 3.0.88.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-revai",
   "upstream": [
     {
       "name": "@ai-sdk/revai",
-      "reviewedVersion": "3.0.85",
+      "reviewedVersion": "3.0.88",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.revAI`, `RevAITranscriptionModel`, `RevAIProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.revAI`, `RevAITranscriptionModel`, `RevAIProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-zMgTQsUdFSGE3Dm2DzQ7sQwRF9ZnOxvDff4c3v6W0WiMfvw5xRQvMc7rKa4vqtd9omIwPVNFq7Fso2HnPeiGjA==",
-      "sourceRef": "npm:@ai-sdk/revai@3.0.85",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-0mURGL2AC8kw6Z8GI9YVKYqWEc5DqXWtoRJ5ZSD+/U1IkeVb7c3DIvuOh/GzVbBJrFPLGdw/yXjzt3FN7Q8jNQ==",
+      "sourceRef": "npm:@ai-sdk/revai@3.0.88",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -57,11 +57,15 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-revai/Porting/map.json",
-      "sha256": "b3e94b03fec4dbfde624777422d9a0acdcae47ae7533e11ae0cc8ca4d6a5d731"
+      "sha256": "28654d247f05265e91f51badd7fce530678aa8304f817a480babf9e150e5dfb4"
     },
     {
       "canonicalPath": "Packages/swift-ai-revai/README.md",
       "sha256": "32a77f874c327ad6fbd54f19ceb56083e14de07a3217eaf545ea25b072677219"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-revai/Sources/SwiftAIRevAI/PublishedModelCapabilities.swift",
+      "sha256": "dba08107238c0740219eb274cbe904a3f2dcc8505fdf61b748968d63394d4377"
     },
     {
       "canonicalPath": "Packages/swift-ai-revai/Sources/SwiftAIRevAI/RevAIAudioModels.swift",
@@ -69,7 +73,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-revai/Sources/SwiftAIRevAI/RevAIProvider.swift",
-      "sha256": "0b4b151afe759761a4215d31eb6cd8c2df776a970fbe7e0a0a963ceeed8f4d7b"
+      "sha256": "9acef7fc4d5cfc7759e83bda43f88ba13bfa92c0dd12aef10e43b75ca0228f61"
     },
     {
       "canonicalPath": "Packages/swift-ai-revai/Sources/SwiftAIRevAI/RevAITranscriptionParsing.swift",
@@ -97,7 +101,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-revai/Tests/SwiftAIRevAITests/RevAIProviderTests.swift",
-      "sha256": "174026100d6f3ae2df699fa98fa6d4a160939ff28ce00bf0bd71dd4a0de37ff4"
+      "sha256": "9a15c623f65ab12fbed6326002a5d6bb0127461a6a0450a076bdc6955801dbab"
     },
     {
       "canonicalPath": "Packages/swift-ai-revai/Tests/SwiftAIRevAITests/TestSupport.swift",
