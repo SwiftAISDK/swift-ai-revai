@@ -3,19 +3,19 @@
   "packages": [
     {
       "name": "@ai-sdk/revai",
-      "reviewedVersion": "3.0.92",
+      "reviewedVersion": "3.0.99",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.revAI`, `RevAITranscriptionModel`, `RevAIProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-revai/Porting/map.json and the package test suite. Matching-release comparison for 3.0.92 to 3.0.99.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-tvIKlwBWIUltHpGH2LY3PEEiGErXDsyzmRW75PhJWH1PYd6uyr8Q+cpvdOpGoi3yU0vVzT5WHvap1gF/C6Vi6w==",
-      "sourceRef": "npm:@ai-sdk/revai@3.0.92",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-DV7I9/tywWwsdvMheXseK2e88p8lzAh8q2lIq633ShZ01e5HhJ8z/2dPJ24y5RVO9MpeHxXSicfWf1PvvT6Peg==",
+      "sourceRef": "npm:@ai-sdk/revai@3.0.99",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/revai request identity to 3.0.92."
+      "contractReview": "Support pollTimeoutMs for transcription polling. Omit empty configuration for poll-only calls."
     }
   ]
 }

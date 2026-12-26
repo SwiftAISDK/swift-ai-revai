@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.1
+## 1.4.0
 
-- Refresh the @ai-sdk/revai request identity to 3.0.92.
-  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.
+- Make the transcription polling deadline configurable.
+  Compatibility: Set pollTimeoutMs in Rev.ai options to override the 60 second default. Requires SwiftAI core 2.0.0.
